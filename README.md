@@ -252,5 +252,5 @@ Developed with ❤️ using PHP, MySQL, HTML, CSS, and JavaScript
 
 ---
 
-**Last Updated**: November 2025
-**Version**: 1.0.0
+**Last Updated**: November 2026
+**Version**: 1.0.1
