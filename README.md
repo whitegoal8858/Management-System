@@ -239,16 +239,16 @@ Developed with ❤️ using PHP, MySQL, HTML, CSS, and JavaScript
 
 ## 🎓 Project Requirements Met
 
-✅ Centralized online platform for lab equipment
-✅ Price and technology comparison features
-✅ Quotation generation system
-✅ Vendor management
-✅ Category-wise equipment listing
-✅ Search and filter functionalities
-✅ Responsive web design
-✅ Database with comprehensive schema
-✅ User registration and authentication
-✅ Modern, professional UI/UX
+✅ Centralized online platform for lab equipment.
+✅ Price and technology comparison features.
+✅ Quotation generation system.
+✅ Vendor management.
+✅ Category-wise equipment listing.
+✅ Search and filter functionalities.
+✅ Responsive web design.
+✅ Database with comprehensive schema.
+✅ User registration and authentication.
+✅ Modern, professional UI/UX.
 
 ---
 
